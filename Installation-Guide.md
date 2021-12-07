@@ -299,23 +299,22 @@ If **your site does not have Adobe Analytics implemented**, you cannot get data 
   
   Each page on your website must be updated with the following html code in order to reference the invitation manager files.
 
-  1. Add the following code to the <head> of your webpages. This will link to the "Overlay.css" file.
+  1. Add the following code to the <head> of your webpages. This will link to the "Overlay.css" file. 
 
-    ` <!--InvitationManager Files --> ` 
+     `<!--InvitationManager Files --> `
 
-    ` <link rel="stylesheet" href="/invitation-manager/Overlay.css"> ` 
+     `<link rel="stylesheet" href="/invitation-manager/Overlay.css"> `
 
-    ` <!-- End InvitationManager Files --> ` 
-
+     `<!-- End InvitationManager Files -->` 
   2. Add the following code to the closing <body> of your web pages. This will link to the "Overlay.js", and "InvitationManager.js" files.
 
-    ` <!-- InvitationManager Files --> `
+     `<!-- InvitationManager Files --> `
 
-    ` <script src="/invitation-manager/Overlay.js"></script> `
+     `<script src="/invitation-manager/Overlay.js"></script> `
 
-    ` <script src="/invitation-manager/InvitationManager.js"></script> `
+     `<script src="/invitation-manager/InvitationManager.js"></script> `
 
-    ` <!-- End InvitationManager Files --> ` 
+     `<!-- End InvitationManager Files -->` 
 
 ## Testing the Invitation Manager 
   
@@ -387,35 +386,37 @@ In order to test your installation you will need to create and publish a test in
   3. Within the console tab, the following information should be displayed once the invite appears. Double check to make sure the information corresponds with the table below. 
 
      #### ADOBE ANALYTICS CLICK EVENT 
-    | Events | _event58_ |
-    | :---:   | :-: |
-    | v1 | _Local day – collected from the settings of your browser/device_ |
-    | v2 | _Local time rounded to the nearest 30min time block – collected from the settings of your browser/device_ |
-    | v4 | _Device type (i.e. desktop or mobile)_ |
-    | v5 | _Language of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
-    | v11 | _Title of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
-    | v12 | _URL of the page_ |
-    | v15 | _Creator of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
-    | **v57** | _The unique name identifying the invitation popup (i.e. Dept. abbreviation – Survey name – Date) in the im.json file._ |
-    | v65 | _AppName for the website – collected from the metadata of the page. If no metadata exists value will return blank_ |
-    | v75 | _Analytics code version used for analytics tracking_ | 
+
+     | Events |  _event58_  |
+     | :---: | :-: |
+     | v1 | _Local day – collected from the settings of your browser/device_ |
+     | v2 | _Local time rounded to the nearest 30min time block – collected from the settings of your browser/device_ |
+     | v4 | _Device type (i.e. desktop or mobile)_ |
+     | v5 | _Language of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
+     | v11 | _Title of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
+     | v12 | _URL of the page_ |
+     | v15 | _Creator of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
+     | **v57** | _The unique name identifying the invitation popup (i.e. Dept. abbreviation – Survey name – Date) in the im.json file._ |
+     | v65 | _AppName for the website – collected from the metadata of the page. If no metadata exists value will return blank_ |
+     | v75 | _Analytics code version used for analytics tracking_ | 
 
   4. Click the “Yes, after my visit” button on the invite. On click, the following information should be displayed in the console tab. Double check to make sure the information corresponds with the table below. 
-  ![Invitation Manager Popup Yes Button](images/invitation-manager-popup-yes-button.png) 
+  ![Invitation Manager Popup Yes Button](images/invitation-manager-popup-yes-button.png)
 
-    #### ADOBE ANALYTICS CLICK EVENT 
-    | Events | _event57_ |
-    | :---:   | :-: |
-    | v1 | _Local day – collected from the settings of your browser/device_ |
-    | v2 | _Local time rounded to the nearest 30min time block – collected from the settings of your browser/device_ |
-    | v4 | _Device type (i.e. desktop or mobile)_ |
-    | v5 | _Language of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
-    | v11 | _Title of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
-    | v12 | _URL of the page_ |
-    | v15 | _Creator of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
-    | **v57** | _The unique name identifying the invitation popup (i.e. Dept. abbreviation – Survey name – Date) in the im.json file._ |
-    | v65 | _AppName for the website – collected from the metadata of the page. If no metadata exists value will return blank_ |
-    | v75 | _Analytics code version used for analytics tracking_ | 
+     #### ADOBE ANALYTICS CLICK EVENT
+
+     | Events | _event57_ |
+     | :---:   | :-: |
+     | v1 | _Local day – collected from the settings of your browser/device_ |
+     | v2 | _Local time rounded to the nearest 30min time block – collected from the settings of your browser/device_ |
+     | v4 | _Device type (i.e. desktop or mobile)_ |
+     | v5 | _Language of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
+     | v11 | _Title of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
+     | v12 | _URL of the page_ |
+     | v15 | _Creator of the page – collected from the metadata of the page. If no metadata exists value will return blank_ |
+     | **v57** | _The unique name identifying the invitation popup (i.e. Dept. abbreviation – Survey name – Date) in the im.json file._ |
+     | v65 | _AppName for the website – collected from the metadata of the page. If no metadata exists value will return blank_ |
+     | v75 | _Analytics code version used for analytics tracking_ | 
 
   5. Repeat the testing steps above for your French pages. 
 
