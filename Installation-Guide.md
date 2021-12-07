@@ -363,8 +363,8 @@ In order to test your installation you will need to create and publish a test in
 
         ` 
         https://exampledomain.com/en/1.html?logim=1&im_scope=page or site&im_surveyid=##&im_nocookiecheck=1&im_nodatecheck=1&logdtm=1 ` 
-  2. Open the Developer Tools and ensure that the console tab is open with persist logs (or preserve logs) enabled, then navigate to your website using the URL in step 1 
-    <ol type="a">
+  2. Open the Developer Tools and ensure that the console tab is open with persist logs (or preserve logs) enabled, then navigate to your website using the URL in step 1
+  <ol type="a">
         <li><strong>Methods to open the Developer Tools:</strong>
             <ol type="i">
                 <li>Hit F12 on your keyboard to open the Developer Tools and select the Console tab. OR</li>
@@ -375,14 +375,19 @@ In order to test your installation you will need to create and publish a test in
         <li><strong>Methods to enable persist logs to ensure continuation of the beacons</strong>
             <ol type="i">
                 <li>Open the Console settings and ensure a check &#10003; appears beside Persist Logs.<p><strong>Chrome/Edge</strong></p>
-                <p><img src="images/chrome-console-log.png" alt="Image showing the steps to activate the Preserve Log in Chrome browser - Web Developer Tools - Console"/></p>
+                <p><img src="images/chrome-console-log.png" alt="Image showing the steps to activate the Preserve Log in Chrome browser - Web Developer 
+                   Tools - Console"/>
+                </p>
                 <p><strong>Firefox</strong></p>
-                <p><img src="images/firefox-console-log.png" alt="Image showing the steps to activate the Persist Logs in Firefox browser - Web Developer Tools - Console"/></p>
+                <p><img src="images/firefox-console-log.png" alt="Image showing the steps to activate the Persist Logs in Firefox browser - Web Developer 
+                   Tools - Console"/></p>
                 <p><strong>Safari</strong></p>
-                <p><img src="images/safari-console-log.png" alt="Image showing the steps to activate the Persist Logs in Safari browser - Web Developer Tools - Console"/></p></li>                
+                <p><img src="images/safari-console-log.png" alt="Image showing the steps to activate the Persist Logs in Safari browser - Web Developer 
+                   Tools - Console"/></p></li>                
             </ol>
         </li>
-    </ol>
+  </ol> 
+
   3. Within the console tab, the following information should be displayed once the invite appears. Double check to make sure the information corresponds with the table below. 
 
      #### ADOBE ANALYTICS CLICK EVENT 
