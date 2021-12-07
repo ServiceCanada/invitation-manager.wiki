@@ -1,14 +1,3 @@
- <style>
-H1{color:Blue !important;}
-H2{color:#960024 !important;}
-H3{color:#C90031 !important;}
-H4{color:#960024 !important;}
-p{color:Black !important;}
-.center{text-align:center;}
-ul.style-circle {list-style-type: circle;}
-ul.style-disc {list-style-type: disc;}
-</style> 
-
 # INVITATION MANAGER PUBLISHING GUIDE 
 
 
@@ -91,10 +80,8 @@ Each pop-up item will contain the following data parameters in the &quot;surveys
 | &quot; **title-en**&quot; | The English title of the invitation popup that will be displayed on the popup for English pages. Example: &quot;GC Survey Study&quot; ![Image showing a Survey popup title example](images/publishing-guide/survey-popup-example.png) |
 | &quot; **title-fr**&quot; | The French title of the invitation popup that will be displayed on the popup for French pages. Example: &quot;Étude d&#39;enquête GC&quot; |
 | &quot; **body-en**&quot; | The English text in the main body that will be displayed on the invitation popup written in html format.Example: ` <p>Please take a few moments to let us know about your experience. </p><p class="mrgn-bttm-0"> Your participation is voluntary and your responses are confidential and anonymous. </p> ` ![Image showing a Survey popup English body example](images/publishing-guide/survey-popup-body-example.png) |
-| &quot; **body-fr**&quot; | The French text in the main body that will be displayed on the invitation popup written in html format. Example: ` <p> Veuillez prendre quelques minutes pour partager votre expérience.</p><p class="mrgn-bttm-0">Votre participation est volontaire, et vos réponses sont confidentielles et anonymes.</p> `
- |
-| &quot; **link-en**&quot; | The destination link to the English survey for when the visitor selects the &quot;yes&quot; button. Example: &quot; ` http://www.mytestsurvey/en.html?queryparameter ` &quot; ![Image showing a survey popup destination-link example](images/publishing-guide/survey-popup-link-example.png)
- |
+| &quot; **body-fr**&quot; | The French text in the main body that will be displayed on the invitation popup written in html format. Example: ` <p> Veuillez prendre quelques minutes pour partager votre expérience.</p><p class="mrgn-bttm-0">Votre participation est volontaire, et vos réponses sont confidentielles et anonymes.</p> ` |
+|  &quot; **link-en**&quot; | The destination link to the English survey for when the visitor selects the &quot;yes&quot; button. Example: &quot; ` http://www.mytestsurvey/en.html?queryparameter ` &quot; ![Image showing a survey popup destination-link example](images/publishing-guide/survey-popup-link-example.png) |
 | &quot; **link-fr**&quot; | The destination link to the English survey for when the visitor selects the &quot;yes&quot; button. Example: &quot;http://www.mytestsurvey/fr.html?queryparameter&quot; |
 | &quot; **start-on**&quot; | The start date the popup invitation will begin to appear for visitors to your site (_yyyy-mm-dd_T_hh:mm:ss_). Example: &quot;2020-09-17T00:00:00&quot; |
 | &quot; **end-on**&quot; | The end date the popup invitation will stop appearing for visitors to your site (_yyyy-mm-dd_T_hh:mm:ss_). Example: &quot;2021-09-17T00:00:00&quot; |
@@ -102,10 +89,9 @@ Each pop-up item will contain the following data parameters in the &quot;surveys
 | &quot; **probability**&quot; | The probability (as an integer) a visitor has the opportunity to view the popup invitation in its scope type. <p>This means that the sum of all popup invitations of the same scope type (i.e. &quot;Entire site&quot; or &quot;Page&quot;) cannot exceed 1.</p> |
 | &quot; **yes-en**&quot; | The English content of the &quot;Yes&quot; button displayed on the popup invitation in html format. Example: " ` <strong>Yes, <span class='wb-inv'>I will take the exit survey </span> after my visit.</strong>` " ![Image showing a Survey popup call to action as a button with 'Yes' value](images/publishing-guide/survey-popup-yes-button-example.png) |
 | &quot; **yes-fr**&quot; | The French content of the &quot;Yes&quot; button displayed on the popup invitation in html format. Example: " ` <strong>Oui, <span class='wb-inv'>je vais participer au sondage de départ </span> après ma visite.</strong>""<strong>Yes, <span class='wb-inv'>I will take the exit survey </span> after my visit.</strong> ` " |
-| &quot; **no-en**&quot; | The English content of the "No" button displayed on the popup invitation in html format. <p>Example: " `No, <span class='wb-inv'>I do not want to take the exit survey, </span> thank you.` "![Image showing a Survey popup call to action as a button with 'No' value](images/publishing-guide/survey-popup-no-button-example.png) </p> |
-| &quot; **no-fr**&quot; | The French content of the &quot;No&quot; button displayed on the popup invitation in html format. <p>Example: &quot; ` Non, <span class="wb-inv">je ne veux pas participer au sondage de départ, </span> merci.`&quot;</p>
- |
-| &quot; **close-en**&quot; | The English text of the close icon or escape key. This is required for accessibility.<p>Example: &quot;Close (escape key)&quot; </p>|
+| &quot; **no-en**&quot; | The English content of the "No" button displayed on the popup invitation in html format. <p>Example: " `No, <span class='wb-inv'>I do not want to take the exit survey, </span> thank you.` "![Image showing a Survey popup call to action as a button with 'No' value](images/publishing-guide/survey-popup-no-button-example.png) </p>  |
+|  &quot; **no-fr**&quot; | The French content of the &quot;No&quot; button displayed on the popup invitation in html format. <p>Example: &quot; ` Non, <span class="wb-inv">je ne veux pas participer au sondage de départ, </span> merci.`&quot;</p> |
+|  &quot; **close-en**&quot; | The English text of the close icon or escape key. This is required for accessibility.<p>Example: &quot;Close (escape key)&quot; </p> |
 | &quot; **close-fr**&quot; | The French text of the close icon or escape key. This is required for accessibility.<p>Example: &quot;Fermer (touche d&#39;échappement)&quot;</p> |
 | &quot; **name**&quot; | The unique name identifying the survey study for the invitation popup (i.e. Dept. abbreviation – Survey name – Date).<p>Example: &quot;ServCan - Exit Survey - 20200917&quot; </p> |
 | &quot; **survey-urls**&quot; | The specific URL&#39;s in which the popup invitation can appear on. This will either be an array of &quot;site&quot; URLs if the survey scope is &quot;Entire Site&quot;, or an array of &quot;url&quot; URLs if the survey scope is &quot;Page&quot;.<p>Example: For [www.exampledomain.com](http://www.exampledomain.com/) site </p> **Entire Site scope type:**<p>![Image showing a json object with how to setup the entire site scope type in the surveys settings](images/publishing-guide/entire-site-scope-type.png)</p> **Page scope type:**<p>![Image showing a json object with how to setup the page scope type in the surveys settings](images/publishing-guide/page-scope-type.png)</p> |
