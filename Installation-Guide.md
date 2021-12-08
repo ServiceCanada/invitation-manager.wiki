@@ -1,5 +1,6 @@
 # Invitation Manager Installation Manual 
- _Non-WET Version_ 
+ _Non-WET Version_
+
  _v1.2.0_   
 
 ## Overview 
