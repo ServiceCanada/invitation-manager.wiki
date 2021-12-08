@@ -1,6 +1,4 @@
-# INVITATION MANAGER PUBLISHING GUIDE 
-
-
+# Invitation Manager Publishing Guide
 Principal Publisher – Service Canada
 
 ## Overview
