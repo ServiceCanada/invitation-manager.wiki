@@ -22,7 +22,7 @@ Any department currently onboarded to Canada.ca and using AEM as their CMS does 
         * config.json 
         * im.json 
 
-        ![A screenshot of a popup that invites the user to open or download the 'invitation-manager.zip file'](images/im-zip.png) 
+        ![A screenshot of a browser popup prompting the user to open or save the 'invitation-manager.zip file'](images/im-zip.png) 
  
 ## Installing the GC Invitation Manager 
 
@@ -343,7 +343,7 @@ In order to test your installation you will need to create and publish a test in
         * **Invite appears:**
             * If the invite appears on your webpage, then you have successfully installed the invitation manager and published a survey invite on your server.
             * Be sure to review the text of the invite to ensure it is displayed properly on your webpage. 
-            ![Image showing an example of Invitation manager popup](images/invitation-manager-popup.png)
+            ![Image showing an example of a invitation manager popup](images/invitation-manager-popup.png)
 
         * **Invite does not appear:**
             * Refer back to the [Invitation Manager Publishing Guide](https://github.com/ServiceCanada/invitation-manager/wiki/Publishing-Guide) to ensure the survey invite was created and published properly. 
@@ -375,15 +375,12 @@ In order to test your installation you will need to create and publish a test in
         <li><strong>Methods to enable persist logs to ensure continuation of the beacons</strong>
             <ol type="i">
                 <li>Open the Console settings and ensure a check &#10003; appears beside Persist Logs.<p><strong>Chrome/Edge</strong></p>
-                <p><img src="images/chrome-console-log.png" alt="Image showing the steps to activate the Preserve Log in Chrome browser - Web Developer 
-                   Tools - Console"/>
+                <p><img src="images/chrome-console-log.png" alt="Image showing the steps to activate the Preserve Log in Chrome browser - Web Developer Tools - Console"/>
                 </p>
                 <p><strong>Firefox</strong></p>
-                <p><img src="images/firefox-console-log.png" alt="Image showing the steps to activate the Persist Logs in Firefox browser - Web Developer 
-                   Tools - Console"/></p>
+                <p><img src="images/firefox-console-log.png" alt="Image showing the steps to activate the Persist Logs in Firefox browser - Web Developer Tools - Console"/></p>
                 <p><strong>Safari</strong></p>
-                <p><img src="images/safari-console-log.png" alt="Image showing the steps to activate the Persist Logs in Safari browser - Web Developer 
-                   Tools - Console"/></p></li>                
+                <p><img src="images/safari-console-log.png" alt="Image showing the steps to activate the Persist Logs in Safari browser - Web Developer Tools - Console"/></p></li>                
             </ol>
         </li>
   </ol> 
@@ -406,7 +403,7 @@ In order to test your installation you will need to create and publish a test in
      | v75 | _Analytics code version used for analytics tracking_ | 
 
   4. Click the “Yes, after my visit” button on the invite. On click, the following information should be displayed in the console tab. Double check to make sure the information corresponds with the table below. 
-  ![Invitation Manager Popup Yes Button](images/invitation-manager-popup-yes-button.png)
+  ![Image showing an example of a invitation Manager Popup Yes Button](images/invitation-manager-popup-yes-button.png)
 
      #### ADOBE ANALYTICS CLICK EVENT
 
