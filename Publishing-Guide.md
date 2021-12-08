@@ -113,17 +113,18 @@ Now that you have successfully installed the invitation manager on your website 
 ### Browser Testing
 
 1. Within the navigation bar of your browser type in the URL address of your website or webpage
-2. Add the query string: **`?logim=1&amp;im\_scope=####&amp;im\_surveyid=#&amp;im\_nocookiecheck=1&amp;im\_nodatecheck=1`** to the end of the URL and adjust the following parameters to target your pop-up invitation:
+2. Add the query string: **`?logim=1&im_scope=####&im_surveyid=##&im_nocookiecheck=1&im_nodatecheck=1`** to the end of the URL and adjust the following parameters to target your pop-up invitation:
 
   | **Parameter** | **Value** |
   | --- | --- |
   | **im\_scope** | <p>The specific scope type you would like to test:</p> <ul><li> **site** : targeting all &quot;Entire Site&quot; scope pop-up invitations</li> <li> **page** : targeting all &quot;Page&quot; scope pop-up invitations</li><ul> |
-  | **im\_surveyid** | The unique ID # assigned in the &quot;im.json&quot; file of the pop-up invitation you would like to target for testing. |
+  | **im\_surveyid** | The unique ID # assigned in the &quot;im.json&quot; file of the pop-up invitation you would like to target for testing.|
 
-    **Example:**
 
-    - `www.exampledomain.com?logim=1&amp;im\_scope=site&amp;im\_surveyid=1&amp;im\_nocookiecheck=1&amp;im\_nodatecheck=1`
-    - `www.exampledomain.com/en.html?logim=1&amp;im\_scope=page&amp;im\_surveyid=4&amp;im\_nocookiecheck=1&amp;im\_nodatecheck=1`
+**Example:**
+
+    www.exampledomain.com?logim=1&im_scope=site&im_surveyid=1&im_nocookiecheck=1&im_nodatecheck=1
+    www.exampledomain.com/en.html?logim=1&im_scope=page&im_surveyid=4&im_nocookiecheck=1&im_nodatecheck=1
 
 ## Appendix
 
