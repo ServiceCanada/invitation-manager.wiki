@@ -404,7 +404,7 @@ In order to test your installation you will need to create and publish a test in
      | v75 | _Analytics code version used for analytics tracking_ | 
 
   4. Click the “Yes, after my visit” button on the invite. On click, the following information should be displayed in the console tab. Double check to make sure the information corresponds with the table below. 
-  ![Image showing an example of a invitation Manager Popup Yes Button](images/invitation-manager-popup-yes-button.png)
+  ![Image showing an example of a invitation manager popup Yes Button](images/invitation-manager-popup-yes-button.png)
 
      #### ADOBE ANALYTICS CLICK EVENT
 
