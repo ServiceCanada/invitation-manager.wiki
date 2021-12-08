@@ -1,7 +1,7 @@
 # Invitation Manager Installation Manual 
- _v1.2.0_  
  _Non-WET Version_ 
- 
+ _v1.2.0_   
+
 ## Overview 
 
 This installation guide outlines the step-by-step process on how to download, install, and test the non-WET version of the GC Invitation Manager.  
