@@ -79,17 +79,17 @@ Each pop-up item will contain the following data parameters in the &quot;surveys
 | &quot; **id**&quot; | A unique ID # given to each survey. It is recommended that the #&#39;s be sequential.  Example &quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot; etc. |
 | &quot; **title-en**&quot; | The English title of the invitation popup that will be displayed on the popup for English pages. Example: &quot;GC Survey Study&quot; ![Image showing a Survey popup title example](images/publishing-guide/survey-popup-example.png) |
 | &quot; **title-fr**&quot; | The French title of the invitation popup that will be displayed on the popup for French pages. Example: &quot;Étude d&#39;enquête GC&quot; |
-| &quot; **body-en**&quot; | The English text in the main body that will be displayed on the invitation popup written in html format.Example: ` <p>Please take a few moments to let us know about your experience. </p><p class="mrgn-bttm-0"> Your participation is voluntary and your responses are confidential and anonymous. </p> ` ![Image showing a Survey popup English body example](images/publishing-guide/survey-popup-body-example.png) |
+| &quot; **body-en**&quot; | The English text in the main body that will be displayed on the invitation popup written in html format. Example: ` <p>Please take a few moments to let us know about your experience. </p><p class="mrgn-bttm-0"> Your participation is voluntary and your responses are confidential and anonymous. </p> ` ![Image showing a Survey popup English body text example](images/publishing-guide/survey-popup-body-example.png) |
 | &quot; **body-fr**&quot; | The French text in the main body that will be displayed on the invitation popup written in html format. Example: ` <p> Veuillez prendre quelques minutes pour partager votre expérience.</p><p class="mrgn-bttm-0">Votre participation est volontaire, et vos réponses sont confidentielles et anonymes.</p> ` |
-|  &quot; **link-en**&quot; | The destination link to the English survey for when the visitor selects the &quot;yes&quot; button. Example: &quot; ` http://www.mytestsurvey/en.html?queryparameter ` &quot; ![Image showing a survey popup destination-link example](images/publishing-guide/survey-popup-link-example.png) |
+|  &quot; **link-en**&quot; | The destination link to the English survey for when the visitor selects the &quot;yes&quot; button. Example: &quot; ` http://www.mytestsurvey/en.html?queryparameter ` &quot; ![Image showing a survey popup destination-link example for the Yes button](images/publishing-guide/survey-popup-link-example.png) |
 | &quot; **link-fr**&quot; | The destination link to the English survey for when the visitor selects the &quot;yes&quot; button. Example: &quot;http://www.mytestsurvey/fr.html?queryparameter&quot; |
 | &quot; **start-on**&quot; | The start date the popup invitation will begin to appear for visitors to your site (_yyyy-mm-dd_T_hh:mm:ss_). Example: &quot;2020-09-17T00:00:00&quot; |
 | &quot; **end-on**&quot; | The end date the popup invitation will stop appearing for visitors to your site (_yyyy-mm-dd_T_hh:mm:ss_). Example: &quot;2021-09-17T00:00:00&quot; |
 | &quot; **type**&quot; | Identifies the specific scope of where the invitation popup of the survey can appear: <ul> <li> &quot; **Entire site**&quot; meaning the popup invitation can appear on any page on your site.</li><li> &quot; **Page**&quot; meaning the popup invitation can only appear on specific pages of your site.</li></ul> |
 | &quot; **probability**&quot; | The probability (as an integer) a visitor has the opportunity to view the popup invitation in its scope type. <p>This means that the sum of all popup invitations of the same scope type (i.e. &quot;Entire site&quot; or &quot;Page&quot;) cannot exceed 1.</p> |
-| &quot; **yes-en**&quot; | The English content of the &quot;Yes&quot; button displayed on the popup invitation in html format. Example: " ` <strong>Yes, <span class='wb-inv'>I will take the exit survey </span> after my visit.</strong>` " ![Image showing a Survey popup call to action as a button with 'Yes' value](images/publishing-guide/survey-popup-yes-button-example.png) |
+| &quot; **yes-en**&quot; | The English content of the &quot;Yes&quot; button displayed on the popup invitation in html format. Example: " ` <strong>Yes, <span class='wb-inv'>I will take the exit survey </span> after my visit.</strong>` " ![Image showing the text for a Survey popup 'Yes' button](images/publishing-guide/survey-popup-yes-button-example.png) |
 | &quot; **yes-fr**&quot; | The French content of the &quot;Yes&quot; button displayed on the popup invitation in html format. Example: " ` <strong>Oui, <span class='wb-inv'>je vais participer au sondage de départ </span> après ma visite.</strong>""<strong>Yes, <span class='wb-inv'>I will take the exit survey </span> after my visit.</strong> ` " |
-| &quot; **no-en**&quot; | The English content of the "No" button displayed on the popup invitation in html format. <p>Example: " `No, <span class='wb-inv'>I do not want to take the exit survey, </span> thank you.` "![Image showing a Survey popup call to action as a button with 'No' value](images/publishing-guide/survey-popup-no-button-example.png) </p>  |
+| &quot; **no-en**&quot; | The English content of the "No" button displayed on the popup invitation in html format. <p>Example: " `No, <span class='wb-inv'>I do not want to take the exit survey, </span> thank you.` "![Image showing a the text for a Survey popup 'No' button](images/publishing-guide/survey-popup-no-button-example.png) </p>  |
 |  &quot; **no-fr**&quot; | The French content of the &quot;No&quot; button displayed on the popup invitation in html format. <p>Example: &quot; ` Non, <span class="wb-inv">je ne veux pas participer au sondage de départ, </span> merci.`&quot;</p> |
 |  &quot; **close-en**&quot; | The English text of the close icon or escape key. This is required for accessibility.<p>Example: &quot;Close (escape key)&quot; </p> |
 | &quot; **close-fr**&quot; | The French text of the close icon or escape key. This is required for accessibility.<p>Example: &quot;Fermer (touche d&#39;échappement)&quot;</p> |
@@ -165,7 +165,7 @@ Software installed on your server(s) designed to trigger and manage invitation p
 
 A customizable popup window that will appear on designated pages within your GC web site prompting the visitor to complete a survey study.
 
-![Invitation Manager Popup components](images/publishing-guide/invitation-manager-popup-components.png) 
+![Image highlighting all the different components that comprise a Invitation Manager Popup](images/publishing-guide/invitation-manager-popup-components.png) 
 
 An invitation popup will always contain the following information:
 
@@ -176,7 +176,7 @@ An invitation popup will always contain the following information:
 
 ### Invitation Manager Flow Charts
 
-![Invitation Manager flow charts](images/publishing-guide/invitation-manager-flow-charts.png)
+![Flow chart depicting the steps of how a Invitation Manager popup is generated](images/publishing-guide/invitation-manager-flow-charts.png)
 
 #### Define a scope Hat – Sub chart 1.1 
 
