@@ -363,7 +363,8 @@ In order to test your installation you will need to create and publish a test in
         **Example:** 
 
         ` 
-        https://exampledomain.com/en/1.html?logim=1&im_scope=page or site&im_surveyid=##&im_nocookiecheck=1&im_nodatecheck=1&logdtm=1 ` 
+        https://exampledomain.com/en/1.html?logim=1&im_scope=page or site&im_surveyid=##&im_nocookiecheck=1&im_nodatecheck=1&logdtm=1 
+` 
   2. Open the Developer Tools and ensure that the console tab is open with persist logs (or preserve logs) enabled, then navigate to your website using the URL in step 1
   <ol type="a">
         <li><strong>Methods to open the Developer Tools:</strong>
