@@ -1,4 +1,4 @@
-# Invitation Manager Installation Manual 
+# Invitation Manager Installation Guide
 Principal Publisher – Service Canada
 
  _Non-WET Version_
