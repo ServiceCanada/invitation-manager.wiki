@@ -5,7 +5,7 @@ Principal Publisher – Service Canada
 
  _v1.2.0_   
 
-[Version en français](https://github.com/ServiceCanada/invitation-manager/wiki/Installation-Guide-fr)
+[Version en français](https://github.com/ServiceCanada/invitation-manager/wiki/Guide-d'installation)
 
 ## Overview 
 
