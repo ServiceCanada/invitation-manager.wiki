@@ -5,6 +5,7 @@ Version non liée à la Boîte à outils de l’expérience Web (BOEW) v1.2.0
 
 _Éditeur principal — Service Canada 2021/11/18_
 
+[English version](https://github.com/ServiceCanada/invitation-manager/wiki/Installation-Guide)
 
 ## Présentation 
 
