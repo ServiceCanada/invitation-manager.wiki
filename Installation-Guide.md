@@ -5,6 +5,8 @@ Principal Publisher – Service Canada
 
  _v1.2.0_   
 
+[Version en français](https://github.com/ServiceCanada/invitation-manager/wiki/Installation-Guide-fr)
+
 ## Overview 
 
 This installation guide outlines the step-by-step process on how to download, install, and test the non-WET version of the GC Invitation Manager.  
