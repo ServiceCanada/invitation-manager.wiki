@@ -1,6 +1,8 @@
 # Gestionnaire d'invitation, guide de publication 
 
-Éditeur principal — Service Canada
+Éditeur principal — Service Canada 
+
+[English version](https://github.com/ServiceCanada/invitation-manager/wiki/Publishing-Guide)
 
 ## Vue d’ensemble
 
