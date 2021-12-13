@@ -1,5 +1,7 @@
 # Invitation Manager Publishing Guide
-Principal Publisher – Service Canada
+Principal Publisher – Service Canada 
+
+[Version en français](https://github.com/ServiceCanada/invitation-manager/wiki/Guide-de-publication) 
 
 ## Overview
 
