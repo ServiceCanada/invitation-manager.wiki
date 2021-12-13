@@ -237,7 +237,7 @@ Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pou
         ]
         </code>
         </pre>
-        <p>Le tableau de sondages est préfabriqué avec les modèles vierges suivants. Le <a href="https://www.gcpedia.gc.ca/gcwiki/images/b/b7/GC-Invitation-Manager-Publishing-Guide-Final-Dec2020-FR.docx" target="_blank">Guide de publication du Gestionnaire d’invitation</a> explique comment personnaliser ces modèles et publier vos propres invitations contextuelles :  </p>
+        <p>Le tableau de sondages est préfabriqué avec les modèles vierges suivants. Le <a href="https://github.com/ServiceCanada/invitation-manager/wiki/Guide-de-publication" target="_blank">Guide de publication du Gestionnaire d’invitation</a> explique comment personnaliser ces modèles et publier vos propres invitations contextuelles :  </p>
         <ul class="style-disc">
           <li><strong>Invitation au niveau du site</strong>
             <pre>
@@ -324,7 +324,7 @@ Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pou
 
 ## Mise à l’essai du Gestionnaire d’invitation 
   
-Pour tester votre installation, vous devrez créer et publier une invitation à l’essai. Consultez le [Guide de publication du Gestionnaire d’invitation](https://www.gcpedia.gc.ca/gcwiki/images/b/b7/GC-Invitation-Manager-Publishing-Guide-Final-Dec2020-FR.docx) pour obtenir des instructions détaillées sur la façon de procéder pour vos serveurs. 
+Pour tester votre installation, vous devrez créer et publier une invitation à l’essai. Consultez le [Guide de publication du Gestionnaire d’invitation](https://github.com/ServiceCanada/invitation-manager/wiki/Guide-de-publication) pour obtenir des instructions détaillées sur la façon de procéder pour vos serveurs. 
 
 **Avant de tester:** 
  * Identifier le nom d’hôte ou les pages sur lesquelles vous souhaitez tester une invitation. Cela devra être fait à la fois sur vos serveurs de simulation et de production (nous recommandons qu’il s’agisse d’une page avec peu ou pas de trafic).  
@@ -333,7 +333,7 @@ Pour tester votre installation, vous devrez créer et publier une invitation à 
 ### Test général 
  **Étapes à suivre pour tester:** 
   1. Publier l’invitation à passer un test 
-     * Consultez le [Guide de publication du Gestionnaire d’invitation](https://www.gcpedia.gc.ca/gcwiki/images/b/b7/GC-Invitation-Manager-Publishing-Guide-Final-Dec2020-FR.docx) pour obtenir des instructions détaillées sur la façon de procéder pour vos serveurs. 
+     * Consultez le [Guide de publication du Gestionnaire d’invitation](https://github.com/ServiceCanada/invitation-manager/wiki/Guide-de-publication) pour obtenir des instructions détaillées sur la façon de procéder pour vos serveurs. 
   2. Générer une chaîne d’interrogation html 
         * En fonction des invitations à l’essai que vous avez créé, modifiez la chaîne d’interrogation URL suivante pour refléter le numéro de sondages et le type de portée que vous avez entrés pour votre invitation à l’enquête:
                 
@@ -352,7 +352,7 @@ Pour tester votre installation, vous devrez créer et publier une invitation à 
             ![Image showing an example of a invitation manager popup](images/invitation-manager-popup.png)
 
         * **L’invitation n’apparaît pas:**
-            * Reportez-vous au [Guide de publication du Gestionnaire d’invitation](https://www.gcpedia.gc.ca/gcwiki/images/b/b7/GC-Invitation-Manager-Publishing-Guide-Final-Dec2020-FR.docx) pour vous assurer que l’invitation au sondage a été créée et publiée correctement. 
+            * Reportez-vous au [Guide de publication du Gestionnaire d’invitation](https://github.com/ServiceCanada/invitation-manager/wiki/Guide-de-publication) pour vous assurer que l’invitation au sondage a été créée et publiée correctement. 
 
   5. Effacez les invitations de test que vous avez créées à partir du fichier « im.json ». 
 
@@ -433,7 +433,7 @@ Si **Adobe Analytics est déjà mis en œuvre sur votre site et que vous avez [a
 
 ### Publier des invitations contextuelles 
 
- Maintenant que le Gestionnaire d’invitation est installé sur votre site Web, vous êtes prêt à commencer à publier des invitations contextuelles. Consultez le [Guide de publication du Gestionnaire d’invitation](https://www.gcpedia.gc.ca/gcwiki/images/b/b7/GC-Invitation-Manager-Publishing-Guide-Final-Dec2020-FR.docx) pour obtenir des instructions détaillées. 
+ Maintenant que le Gestionnaire d’invitation est installé sur votre site Web, vous êtes prêt à commencer à publier des invitations contextuelles. Consultez le [Guide de publication du Gestionnaire d’invitation](https://github.com/ServiceCanada/invitation-manager/wiki/Guide-de-publication) pour obtenir des instructions détaillées. 
 
 ### Obtenir du soutien 
 
