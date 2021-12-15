@@ -183,8 +183,8 @@ If **your site does not have Adobe Analytics implemented**, you cannot get data 
       </li>
       <li>
         <strong>Surveys</strong>: this section is comprised of parameters used to create, customize the html and activate/deactivate the invite(s) that will appear on your site.
-        <pre>
-        <code>
+        
+
         "surveys" : [
         {
           "id" : "1",
@@ -234,13 +234,11 @@ If **your site does not have Adobe Analytics implemented**, you cannot get data 
           ]
         }
         ]
-        </code>
-        </pre>
-        <p>The surveys array is pre-built with the following blank templates. How to customize these templates and publish your own invitation popup’s is covered in the <a href="https://github.com/ServiceCanada/invitation-manager/wiki/Publishing-Guide" title="Invitation Manager Publishing Guide" target="_blank"> Invitation Manager Publishing Guide</a>:</p>
+<p>The surveys array is pre-built with the following blank templates. How to customize these templates and publish your own invitation popup’s is covered in the <a href="https://github.com/ServiceCanada/invitation-manager/wiki/Publishing-Guide" title="Invitation Manager Publishing Guide" target="_blank"> Invitation Manager Publishing Guide</a>:</p>
         <ul class="style-disc">
           <li><strong>Site level invite</strong>
-            <pre>
-            <code>
+            
+
             {
               "id" : "1",
               "title-en" : "English Title",
@@ -251,7 +249,7 @@ If **your site does not have Adobe Analytics implemented**, you cannot get data 
               "link-fr" : "https://survey1_link_fr",
               "start-on" : "YYYY-MM-DDTHH:mm:ss",
               "end-on" : "YYYY-MM-DDTHH:mm:ss",
-              <strong>"type" : "Entire site"</strong>,
+              "type" : "Entire site",
               "probability" : Value_less_than_one,
               "yes-en" : "<strong>Yes, <span class='wb-inv'>I will take the exit survey </span>after my visit.</strong>",
               "yes-fr" : "<strong>Oui, <span class='wb-inv'>je vais participer au sondage de départ </span>après ma visite.</strong>",
@@ -264,12 +262,10 @@ If **your site does not have Adobe Analytics implemented**, you cannot get data 
                 {"site" : "^site_domain.com"}
               ]
             },
-            </code>
-            </pre>
-          </li>
+</li>
           <li><strong>Page level invite</strong>
-          <pre>
-            <code>
+         
+
             {
               "id" : "2",
               "title-en" : "English Title",
@@ -280,7 +276,7 @@ If **your site does not have Adobe Analytics implemented**, you cannot get data 
               "link-fr" : "http://www1.canada.ca/fr/contact/mon_dossier_sc.html?referrer=logout",
               "start-on" : "YYYY-MM-DDTHH:mm:ss",
               "end-on" : "YYYY-MM-DDTHH:mm:ss",
-              <strong>"type" : "Page"</strong>,
+              "type" : "Page",
               "probability" : Value_less_than_one,
               "yes-en" : "<strong>Yes,  <span class='wb-inv'>I will take the exit survey </span> after my visit.</strong>",
               "yes-fr" : "<strong>Oui, <span class='wb-inv'>je vais participer au sondage de départ </span> après ma visite.</strong>",
@@ -294,8 +290,7 @@ If **your site does not have Adobe Analytics implemented**, you cannot get data 
               { "url" : "https://domain_example/example-fra.html"}
               ]
             }
-            </code></pre>
-          </li>
+</li>
         </ul>
       </li>
     </ol> 
