@@ -184,8 +184,8 @@ Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pou
       </li>
       <li>
         <strong>Sondages</strong>: cette section comprend les paramètres utilisés pour créer ou personnaliser le fichier html, et pour activer ou désactiver les invitations qui apparaîtront sur votre site.
-        <pre>
-        <code>
+        
+ 
         "surveys" : [
         {
           "id" : "1",
@@ -234,14 +234,14 @@ Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pou
             { "url" : "https://domain_example/example-fra.html"}
           ]
         }
-        ]
-        </code>
-        </pre>
-        <p>Le tableau de sondages est préfabriqué avec les modèles vierges suivants. Le <a href="https://github.com/ServiceCanada/invitation-manager/wiki/Guide-de-publication" target="_blank">Guide de publication du Gestionnaire d’invitation</a> explique comment personnaliser ces modèles et publier vos propres invitations contextuelles :  </p>
+        ] 
+
+        
+<p>Le tableau de sondages est préfabriqué avec les modèles vierges suivants. Le <a href="https://github.com/ServiceCanada/invitation-manager/wiki/Guide-de-publication" target="_blank">Guide de publication du Gestionnaire d’invitation</a> explique comment personnaliser ces modèles et publier vos propres invitations contextuelles :  </p>
         <ul class="style-disc">
           <li><strong>Invitation au niveau du site</strong>
-            <pre>
-            <code>
+          
+
             {
               "id" : "1",
               "title-en" : "English Title",
@@ -252,7 +252,7 @@ Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pou
               "link-fr" : "https://survey1_link_fr",
               "start-on" : "YYYY-MM-DDTHH:mm:ss",
               "end-on" : "YYYY-MM-DDTHH:mm:ss",
-              <strong>"type" : "Entire site"</strong>,
+              "type" : "Entire site",
               "probability" : Value_less_than_one,
               "yes-en" : "<strong>Yes, <span class='wb-inv'>I will take the exit survey </span>after my visit.</strong>",
               "yes-fr" : "<strong>Oui, <span class='wb-inv'>je vais participer au sondage de départ </span>après ma visite.</strong>",
@@ -265,12 +265,11 @@ Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pou
                 {"site" : "^site_domain.com"}
               ]
             },
-            </code>
-            </pre>
-          </li>
+
+</li>
           <li><strong>Invitation au niveau de la page</strong>
-          <pre>
-            <code>
+          
+
             {
               "id" : "2",
               "title-en" : "English Title",
@@ -281,7 +280,7 @@ Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pou
               "link-fr" : "http://www1.canada.ca/fr/contact/mon_dossier_sc.html?referrer=logout",
               "start-on" : "YYYY-MM-DDTHH:mm:ss",
               "end-on" : "YYYY-MM-DDTHH:mm:ss",
-              <strong>"type" : "Page"</strong>,
+              "type" : "Page",
               "probability" : Value_less_than_one,
               "yes-en" : "<strong>Yes,  <span class='wb-inv'>I will take the exit survey </span> after my visit.</strong>",
               "yes-fr" : "<strong>Oui, <span class='wb-inv'>je vais participer au sondage de départ </span> après ma visite.</strong>",
@@ -295,8 +294,7 @@ Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pou
               { "url" : "https://domain_example/example-fra.html"}
               ]
             }
-            </code></pre>
-          </li>
+</li>
         </ul>
       </li>
     </ol> 
