@@ -18,7 +18,7 @@ Tout ministère actuellement intégré à Canada.ca et qui utilise Adobe Experie
 ## Télécharger le Gestionnaire d’invitation du gouvernement du Canada 
 
  Pour télécharger l’outil Gestionnaire d’invitation du gouvernement du Canada: 
- 1. Cliquez sur le lien suivant pour télécharger le fichier invitation-manager.zip et sauvegardezle sur votre lecteur local : https://servicecanada.github.io/invitation-manager/Invitation-manager.zip
+ 1. Cliquez sur le lien suivant pour télécharger le fichier invitation-manager.zip et sauvegardezle sur votre lecteur local : https://github.com/ServiceCanada/invitation-manager/releases/download/v1.2.0/invitation-manager.zip
  2. Cliquez pour ouvrir le fichier « .zip » ou utilisez n’importe quel outil pour décompresser le fichier et enregistrer son contenu sur votre lecteur local. Dans le fichier ZIP, vous trouverez le dossier « invitation-manager » : 
     * Dossier “invitation-manager”:
         * InvitationManager.js 
