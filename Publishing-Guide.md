@@ -7,7 +7,7 @@ Principal Publisher – Service Canada
 
 This publishing guide outlines the step-by-step process on how to publish pop-up invitations on your departments&#39; website.
 
-If you haven&#39;t installed the GC invitation manager tool, submit a request to have the Invitation Manager installed on your website.
+If you haven&#39;t installed the GC invitation manager tool, [submit a request to have the Invitation Manager installed on your website](https://www.gcpedia.gc.ca/wiki/Request_to_install_the_Invitation_Manager_on_non-Canada.ca_websites).
 
 ## Publishing a pop-up invitation
 
