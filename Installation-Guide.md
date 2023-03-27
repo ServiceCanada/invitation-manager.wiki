@@ -18,7 +18,7 @@ Any department currently onboarded to Canada.ca and using AEM as their CMS does 
 ## Download the GC Invitation Manager 
 
  To download the GC Invitation Manager tool: 
- 1. Click the following link to download the invitation-manager.zip file and save to your local drive: https://github.com/ServiceCanada/invitation-manager/releases/download/v1.2.0/invitation-manager.zip
+ 1. Click the following link to download the invitation-manager.zip file and save to your local drive: https://github.com/ServiceCanada/invitation-manager/archive/refs/tags/v1.2.1.zip
  2. Click to open the .zip file or use any tool to un-zip the file and save contents to your local drive. Within the ZIP file you will find the following: 
     * “invitation-manager” > src folder:
         * InvitationManager.js 
