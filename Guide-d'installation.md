@@ -1,6 +1,6 @@
 # Gestionnaire d'invitation, Manuel d'installation
 
-Version non liée à la Boîte à outils de l’expérience Web (BOEW) v1.2.0 
+Version non liée à la Boîte à outils de l’expérience Web (BOEW) v1.2.1 
 
 
 _Éditeur principal — Service Canada 2021/11/18_
@@ -18,9 +18,9 @@ Tout ministère actuellement intégré à Canada.ca et qui utilise Adobe Experie
 ## Télécharger le Gestionnaire d’invitation du gouvernement du Canada 
 
  Pour télécharger l’outil Gestionnaire d’invitation du gouvernement du Canada: 
- 1. Cliquez sur le lien suivant pour télécharger le fichier invitation-manager.zip et sauvegardezle sur votre lecteur local : https://github.com/ServiceCanada/invitation-manager/releases/download/v1.2.0/invitation-manager.zip
+ 1. Cliquez sur le lien suivant pour télécharger le fichier invitation-manager.zip et sauvegardezle sur votre lecteur local : https://github.com/ServiceCanada/invitation-manager/archive/refs/tags/v1.2.1.zip
  2. Cliquez pour ouvrir le fichier « .zip » ou utilisez n’importe quel outil pour décompresser le fichier et enregistrer son contenu sur votre lecteur local. Dans le fichier ZIP, vous trouverez le dossier « invitation-manager » : 
-    * Dossier “invitation-manager”:
+    * Dossier “invitation-manager” > src :
         * InvitationManager.js 
         * Overlay.js 
         * Overlay.css 
