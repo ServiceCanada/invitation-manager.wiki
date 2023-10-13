@@ -1,6 +1,6 @@
 # Gestionnaire d'invitation, Manuel d'installation
 
-Version non liée à la Boîte à outils de l’expérience Web (BOEW) v1.2.1 
+Version non liée à la Boîte à outils de l’expérience Web (BOEW) v1.2.2 
 
 
 _Éditeur principal — Service Canada 2021/11/18_
