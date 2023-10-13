@@ -53,6 +53,7 @@
 		</ul>
 	</li>
 </ol>
+<hr>
 <details>
 	<summary>Update from V1.2.0 to V1.2.1</summary>
 	<h3>Step 1: Downloading the installation files</h3>
