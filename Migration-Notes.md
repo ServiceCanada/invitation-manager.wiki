@@ -1,7 +1,7 @@
-<h2>Update Invitation Manager to V1.2.1 - Fixing issues with Task Success Survey Referrer value being cut-off</h2>
+<h2>Update Invitation Manager to V1.2.2 - Fixing issues with Task Success Survey Referrer value being cut-off</h2>
 <h3>Step 1: Downloading the installation files</h3>
 <p>Click this link to download the GC Invitation Manager tool: 
-	<a href="https://github.com/ServiceCanada/invitation-manager/releases/download/v1.2.1/invitation-manager.zip" download>Download the Invitation Manager Zip file</a>
+	<a href="https://github.com/ServiceCanada/invitation-manager/releases/download/v1.2.2/invitation-manager.zip" download>Download the Invitation Manager Zip file</a>
 </p>
 <p>Click to open the .zip file or use any tool to un-zip the file and save contents to your local drive.</p>
 <p>Within the ZIP file you will find the following:</p>
@@ -53,6 +53,33 @@
 		</ul>
 	</li>
 </ol>
+<details>
+	<summary>Update from V1.2.0 to V1.2.1</summary>
+	<h3>Step 1: Downloading the installation files</h3>
+	<p>Click this link to download the GC Invitation Manager tool: <a href="https://github.com/ServiceCanada/invitation-manager/releases/download/v1.2.1/invitation-manager.zip" download>Download the Invitation Manager Zip file</a>
+	</p>
+	<p>Click to open the .zip file or use any tool to un-zip the file and save contents to your local drive.</p>
+	<p>Within the ZIP file you will find the following:</p>
+	<ul>
+		<li>
+			“invitation-manager” folder:
+			<ul>
+				<li>InvitationManager.js</li>
+				<li>Overlay.js</li>
+				<li>Overlay.css</li>
+				<li>config.json</li>
+				<li>im.json</li>
+			</ul>
+		</li>
+	</ul>
+	<h3>Step 2: Upload the required files to your server</h3>
+	<p>The following are the <span class="strong underline">ONLY</span> files that will need to be updated - copy and replace them into the location of the older files:
+	</p>
+	<ol type="a">
+		<li>InvitationManager.js</li>
+		<li>Overlay.css</li>
+	</ol>
+</details>
 <details>
 	<summary>Update from V1.1.1 to V1.2.0</summary>
 	<h3>Step 1: Downloading the installation files</h3>
