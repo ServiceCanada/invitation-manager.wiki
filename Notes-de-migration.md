@@ -59,7 +59,7 @@
 		<summary>Mise à Jour de V1.2.0 à V1.2.1</summary>
 		<h3>Étape 1: Téléchargez les fichiers d’installation</h3>
 	<p>Cliquez ce lien pour télécharger l'outil de Gestionnaire d’Invitation du gouvernement du Canada: 
-			<a href="https://github.com/ServiceCanada/invitation-manager/releases/download/v1.2.1/invitation-manager.zip" download>Téléchargez le fichier Zip du Gestionnaire d'Invitation</a>
+			<a href="https://github.com/ServiceCanada/invitation-manager/archive/refs/tags/v1.2.1.zip" download>Téléchargez le fichier Zip du Gestionnaire d'Invitation</a>
 	</p>
 	<p>Cliquez pour ouvrir le fichier .zip ou utilisez n’importe quel outil pour décompresser le fichier et enregistrez son contenu sur votre lecteur local. Dans le fichier ZIP vous trouverez ce qui suit:</p>
 	<ul><li>Dossier “invitation-manager”:
