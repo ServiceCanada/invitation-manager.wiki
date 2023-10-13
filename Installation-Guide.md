@@ -3,7 +3,7 @@ Principal Publisher – Service Canada
 
  _Non-WET Version_
 
- _v1.2.1_   
+ _v1.2.2_   
 
 [Version en français](https://github.com/ServiceCanada/invitation-manager/wiki/Guide-d'installation)
 
