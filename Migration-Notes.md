@@ -57,7 +57,7 @@
 <details>
 	<summary>Update from V1.2.0 to V1.2.1</summary>
 	<h3>Step 1: Downloading the installation files</h3>
-	<p>Click this link to download the GC Invitation Manager tool: <a href="https://github.com/ServiceCanada/invitation-manager/releases/download/v1.2.1/invitation-manager.zip" download>Download the Invitation Manager Zip file</a>
+	<p>Click this link to download the GC Invitation Manager tool: <a href="https://github.com/ServiceCanada/invitation-manager/archive/refs/tags/v1.2.1.zip" download>Download the Invitation Manager Zip file</a>
 	</p>
 	<p>Click to open the .zip file or use any tool to un-zip the file and save contents to your local drive.</p>
 	<p>Within the ZIP file you will find the following:</p>
