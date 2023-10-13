@@ -136,7 +136,7 @@
 	</ol>
 	<h3>Step 3: Configure your settings - Update parameters</h3>	
 	<ol>
-<li>
+		<li>
 			<span class="strong underline">dbURL</span>
 			<ul>
 				<li><p>Open the “config.json” file in the “invitation-manager” folder or in your alternative saved folder and locate the “dbURL” parameter.</p> 
