@@ -114,7 +114,7 @@ Maintenant que vous avez installé avec succès le gestionnaire d’invitation s
 ### Mise à l’essai dans les navigateurs
 
 1. Dans la barre de navigation de votre navigateur, saisissez l'adresse URL de votre site ou de votre page web.
-2. Ajoutez la chaîne de requête: **?logim=1&im_scope=####&im_surveyid=##&im_nocookiecheck=1&im_nodatecheck=1** à la fin de l'URL et ajustez les paramètres suivants pour cibler votre invitation contextuelle.
+2. Ajoutez la chaîne de requête: **`?logim=1&im_scope=####&im_surveyid=##&im_nocookiecheck=1&im_nodatecheck=1`** à la fin de l'URL et ajustez les paramètres suivants pour cibler votre invitation contextuelle.
 3. Rafraîchissez la page jusqu'à ce que vous voyiez votre invitation contextuelle apparaître. _Remarque : Si vous rencontrez des problèmes, essayez de vider votre cache ou d'utiliser un onglet privé/incognito. Cela est normal et dû aux paramètres de probabilité dans l'outil de l'invitation contextuelle._
 
 Si vous avez un compte Adobe Analytics, vous pouvez rapporter le nombre de visiteurs qui ont vu l'invitation et combien ont cliqué sur « Oui » en utilisant des dimensions et des mesures spécifiques que nous fournissons dans Adobe Analytics. Pour plus de détails, consultez notre guide utilisateur : [Guide de l'Utilisateur pour Adobe Analytics - Rapports sur les invitations contextuelles](https://www.gcpedia.gc.ca/wiki/Guide_de_l%27Utilisateur_pour_Adobe_Analytics_-_Rapports_sur_les_invitations_contextuelles).
