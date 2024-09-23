@@ -112,8 +112,15 @@ Now that you have successfully installed the invitation manager on your website 
 
 ### Browser Testing
 
-1. Within the navigation bar of your browser type in the URL address of your website or webpage
-2. Add the query string: **`?logim=1&im_scope=####&im_surveyid=##&im_nocookiecheck=1&im_nodatecheck=1`** to the end of the URL and adjust the following parameters to target your pop-up invitation:
+1. Within the navigation bar of your browser type in the URL address of your website or webpage.
+2. Add the query string: **`?logim=1&im_scope=####&im_surveyid=##&im_nocookiecheck=1&im_nodatecheck=1`** to the end of the URL and adjust the following parameters to target your pop-up invitation.
+3. Refresh the page until you see your pop-up appear.
+_Note: If you encounter issues, try clearing your cache or using a private/incognito tab. This is normal and due to the probability parameters within the pop-up tool._
+
+If you have an Adobe Analytics account, you can report on the number of visitors who saw the invite and how many clicked “Yes” using specific dimensions and metrics that we provide in Adobe Analytics. For details, refer to our User Guide: [Adobe Analytics User Guide - Pop-up Invitation Reports](https://www.gcpedia.gc.ca/wiki/Adobe_Analytics_User_Guide_-_Pop-up_Invitation_Reports).
+
+Note: You can still report on your pop-up in Adobe Analytics even if the page does not have Adobe Analytics installed. If you are interested in learning about Adobe Analytics, visit our [Adobe Analytics GCXchange page](https://gcxgce.sharepoint.com/teams/10001402/SitePages/Adobe-Analytics.aspx?xsdata=MDV8MDJ8bWFyaWF2aWN0b3JpYS5zb2tvbG92QHNlcnZpY2VjYW5hZGEuZ2MuY2F8YjNkNDcyMzQyMmU2NDczMzcwZDcwOGRjZDhiMmEzNjN8OWVkNTU4NDY4YTgxNDI0NmFjZDhiMWEwMWFiZmMwZDF8MHwwfDYzODYyMzUwODk2Mjk5ODEwNHxVbmtub3dufFRXRnBiR1pzYjNkOGV5SldJam9pTUM0d0xqQXdNREFpTENKUUlqb2lWMmx1TXpJaUxDSkJUaUk2SWsxaGFXd2lMQ0pYVkNJNk1uMD18MHx8fA%3d%3d&sdata=L2FIaFpqTDd5aDJQbGx1cm82d3RhMVMyYjVpMmpQai9NSjh4eWt2YVRjRT0%3d).
+
 
   | **Parameter** | **Value** |
   | --- | --- |
