@@ -83,9 +83,9 @@ Si **Adobe Analytics est déjà mis en œuvre sur votre site**, vous pouvez acti
         </li>        
     </ol> 
 
-Pour **obtenir des données sur les invitations contextuelles**, consultez le [Guide de l’utilisateur pour Adobe Analytics - Rapports sur les invitations contextuelles](https://www.gcpedia.gc.ca/wiki/Guide_de_l%27Utilisateur_pour_Adobe_Analytics_-_Rapports_sur_les_invitations_contextuelles) dans GCpedia. 
+Pour **obtenir des données sur les invitations contextuelles**, consultez le [Guide de l’utilisateur pour Adobe Analytics - Rapports sur les invitations contextuelles](https://gcxgce.sharepoint.com/teams/10001402/SitePages/fr/Adobe-Analytics-User-Guide---Pop-up-Invitation-Reports.aspx) dans GCÉchange. 
 
-Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pouvez pas obtenir des données sur vos invitations contextuelles. Si vous souhaitez qu’Adobe Analytics soit mis en œuvre sur votre site et que vous voulez en apprendre davantage à ce sujet, consultez la page [Adobe Analytics – Mise en œuvre sur les sites Web autres que Canada.ca](https://www.gcpedia.gc.ca/wiki/Adobe_Analytics_-_Impl%C3%A9mentation_sur_les_sites_Web_non-Canada.ca) dans GCpédia. 
+Si **Adobe Analytics n’a pas été mis en œuvre sur votre site**, vous ne pouvez pas obtenir des données sur vos invitations contextuelles. Si vous souhaitez qu’Adobe Analytics soit mis en œuvre sur votre site et que vous voulez en apprendre davantage à ce sujet, consultez la page [Adobe Analytics – Mise en œuvre sur les sites Web autres que Canada.ca](https://gcxgce.sharepoint.com/teams/10001402/SitePages/fr/Adobe-Analytics---Implementation-on-non-Canada.ca-websites.aspx) dans GCÉchange. 
 
 #### Configurer les paramètres généraux 
 
