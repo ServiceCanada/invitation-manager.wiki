@@ -8,7 +8,7 @@
 
 Le présent guide de publication décrit le processus étape par étape pour publier des fenêtres contextuelles d’invitation sur le site Web des différents ministères. 
 
-Si vous n’avez pas installé l’outil de gestion des invitations du GC, veuillez [soumettre une demande pour que le gestionnaire d’invitation soit installé sur votre site Web](https://www.gcpedia.gc.ca/wiki/Installation_du_gestionnaire_d%E2%80%99invitation_sur_un_site_Web_autre_que_Canada.ca). 
+Si vous n’avez pas installé l’outil de gestion des invitations du GC, veuillez [soumettre une demande pour que le gestionnaire d’invitation soit installé sur votre site Web](https://requestform.portal.gc.ca/billets.html). 
 
 ## Publier une invitation contextuelle d’invitation 
 
@@ -117,9 +117,9 @@ Maintenant que vous avez installé avec succès le gestionnaire d’invitation s
 2. Ajoutez la chaîne de requête: **`?logim=1&im_scope=####&im_surveyid=##&im_nocookiecheck=1&im_nodatecheck=1`** à la fin de l'URL et ajustez les paramètres suivants pour cibler votre invitation contextuelle.
 3. Rafraîchissez la page jusqu'à ce que vous voyiez votre invitation contextuelle apparaître. _Remarque : Si vous rencontrez des problèmes, essayez de vider votre cache ou d'utiliser un onglet privé/incognito. Cela est normal et dû aux paramètres de probabilité dans l'outil de l'invitation contextuelle._
 
-Si vous avez un compte Adobe Analytics, vous pouvez rapporter le nombre de visiteurs qui ont vu l'invitation et combien ont cliqué sur « Oui » en utilisant des dimensions et des mesures spécifiques que nous fournissons dans Adobe Analytics. Pour plus de détails, consultez notre guide utilisateur : [Guide de l'Utilisateur pour Adobe Analytics - Rapports sur les invitations contextuelles](https://www.gcpedia.gc.ca/wiki/Guide_de_l%27Utilisateur_pour_Adobe_Analytics_-_Rapports_sur_les_invitations_contextuelles).
+Si vous avez un compte Adobe Analytics, vous pouvez rapporter le nombre de visiteurs qui ont vu l'invitation et combien ont cliqué sur « Oui » en utilisant des dimensions et des mesures spécifiques que nous fournissons dans Adobe Analytics. Pour plus de détails, consultez notre guide utilisateur : [Guide de l'Utilisateur pour Adobe Analytics - Rapports sur les invitations contextuelles](https://gcxgce.sharepoint.com/teams/10001402/SitePages/fr/Adobe-Analytics-User-Guide---Pop-up-Invitation-Reports.aspx).
 
-Remarque : Vous pouvez toujours rapporter votre invitation contextuelle dans Adobe Analytics même si la page n'a pas Adobe Analytics installé. Si vous êtes intéressé par l'apprentissage d'Adobe Analytics, visitez notre page [Adobe Analytics page de GCÉchange](https://gcxgce.sharepoint.com/teams/10001402/SitePages/Outil-d%27analyse-Web-du-GC---Adobe-Analytics.aspx).
+Remarque : Vous pouvez toujours rapporter votre invitation contextuelle dans Adobe Analytics même si la page n'a pas Adobe Analytics installé. Si vous êtes intéressé par l'apprentissage d'Adobe Analytics, visitez notre page [Adobe Analytics page de GCÉchange](https://gcxgce.sharepoint.com/teams/10001402/SitePages/fr/Adobe-Analytics.aspx).
 
   | **Paramètres** | **Valeur** |
   | --- | --- |
