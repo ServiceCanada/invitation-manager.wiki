@@ -85,7 +85,7 @@ If **Adobe Analytics is already implemented on your site**, you can enable track
 
 To **get data on your pop-up invitations**, refer to the [Pop-Up Invitation Reports User Guide](https://gcxgce.sharepoint.com/teams/10001402/SitePages/Adobe-Analytics-User-Guide---Pop-up-Invitation-Reports.aspx) on GCXchange. 
 
-If **your site does not have Adobe Analytics implemented**, you cannot get data on your pop-up invitations. If you would like to have Adobe Analytics implemented on your site, you can learn more by visiting the [Adobe Analytics - Implementation on non-Canada.ca websites](https://gcxgce.sharepoint.com/teams/10001402/SitePages/fr/Adobe-Analytics---Implementation-on-non-Canada.ca-websites.aspx?csf=1&web=1&share=ESFqcOZnWDlLjk59vev8E-gBhm-ZlL582IyqRgRDMcmn4A&e=Ufpjh5&CID=c72c5d03-b2ee-4517-be40-86d657de1f60). 
+If **your site does not have Adobe Analytics implemented**, you cannot get data on your pop-up invitations. If you would like to have Adobe Analytics implemented on your site, you can learn more by visiting the [Adobe Analytics - Implementation on non-Canada.ca websites](https://gcxgce.sharepoint.com/teams/10001402/SitePages/Adobe-Analytics---Implementation-on-non-Canada.ca-websites.aspx). 
 
 #### Configuring general settings 
 
